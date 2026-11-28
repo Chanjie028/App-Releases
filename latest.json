@@ -1,6 +1,6 @@
 {
-  "version": "1.9.13",
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/MyTV-Releases/main/myTV_1.9.13.apk",
-  "description": "v1.9.13 正式版：应用图标换成深灰底+白色电视轮廓+红色播放三角（自适应矢量、各密度位图、单色图标） / 手机版整站配色改为图标同源的红+深灰（主色 #D81D23，深色版 #14161B、卡片 #1D2129、亮红 #F0444C） / 激活页换风格（深灰渐变+红色微光背景、标题红三角、输入框改实心卡片+红色聚焦描边、主按钮红实心胶囊+副按钮幽灵描边）",
-  "versionCode": 453
+  "version": "1.9.14",
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/MyTV-Releases/main/myTV_1.9.14.apk",
+  "description": "v1.9.14 正式版：应用图标换成白底+蓝色圆角块（#0285D2）+白色「IPTV」字样+蓝色底座横条 / 手机版浅色恢复原来的蓝色风格（主色 #1677FF） / 深色版保持红色风格（亮红 #F0444C、深灰 #14161B、卡片 #1D2129） / 激活页配色随主题切换（浅色深蓝渐变配蓝描边白按钮，深色深灰渐变配红描边红按钮）",
+  "versionCode": 454
 }
