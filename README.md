@@ -1,8 +1,37 @@
 # App-Releases
 
-各 App 的成品 APK 与更新清单都集中放在这个仓库，源码仓库转为私有，不影响自动更新。
+各 App 的成品安装包与更新清单集中放在这个仓库（源码仓库均为私有）。**仓库按 App 分目录**，
+新版本只往对应目录里放，历史版本留在 GitHub Releases 里。
 
-## myTV
+## 目录结构
+
+```
+App-Releases/
+├── MyTV/          myTV 1.9.17         TV 版 + 手机版（com.coocaa.iptv / com.mytv.iptv）
+├── CooTV/         CooTV 0.6.13        com.coocaa.iptv
+├── MusicTV/       MusicTV 5.1.39      com.carmusic.tv
+├── CarMusic/      CarMusic 4.6.0      手机版 com.jie.carmusic / 车机版 com.hcn.AutoMediaPlayer
+├── URL/           链接类资源（下载直链索引、m3u 播放源、订阅地址）
+├── latest.json            兼容地址：已装 myTV 轮询的旧路径，内容同 MyTV/latest.json，勿删
+├── latest-mobile.json     同上（手机版）
+└── README.md
+```
+
+**分类规则（以后上传自动归类）**
+
+| 匹配 | 目录 |
+| --- | --- |
+| `myTV_<版本>.apk` / `myTV_<版本>_mobile.apk` / `latest*.json` | `MyTV/` |
+| `CooTV-<版本>.apk` / `cootv.json` | `CooTV/` |
+| `MusicTV-<版本>.apk` / `musictv.json` | `MusicTV/` |
+| `CarMusic-<版本>-phone.apk` / `-hcn.apk` / `carmusic*.json` | `CarMusic/` |
+| `*.m3u` / `*.txt` / 其它纯链接清单 | `URL/` |
+
+**保留策略**：每个分类目录只保留**当前版本**的安装包和清单，发新版时删掉旧包
+（`git rm`），历史版本仍可从 Releases 下载回滚。分类目录外的散落文件（含 2026-11-29 之前的
+`myTV_1.9.5` ~ `myTV_1.9.16` 旧包）已清理。
+
+## MyTV
 
 Android IPTV 直播播放软件，一套代码两个版本，功能一致：
 
@@ -11,24 +40,24 @@ Android IPTV 直播播放软件，一套代码两个版本，功能一致：
 | TV 版 | `com.coocaa.iptv` | 电视 / 盒子 / 投影 | 遥控器操作，可覆盖升级旧版本 |
 | 手机版 | `com.mytv.iptv` | 手机 / 平板 | 竖屏触摸，可与 TV 版共存 |
 
-- 更新清单：`latest.json`（TV 版）、`latest-mobile.json`（手机版），两个版本各读各的，不会互相装错包
-- 安装包：`myTV_<版本>.apk` / `myTV_<版本>_mobile.apk`，同时放在 GitHub Releases
+- 更新清单：`MyTV/latest.json`（TV 版）、`MyTV/latest-mobile.json`（手机版）
+- 安装包：`MyTV/myTV_1.9.17.apk` / `MyTV/myTV_1.9.17_mobile.apk`
 - 当前版本：**1.9.17**（versionCode 457）
-- 发布页：<https://github.com/Chanjie028/App-Releases/releases>
 
 ## CooTV
 
-- 更新清单：`cootv.json`
-- 安装包：`CooTV-<版本>.apk`（GitHub Releases），包名 `com.coocaa.iptv`
+- 更新清单：`CooTV/cootv.json`
+- 安装包：`CooTV/CooTV-0.6.13.apk`（同时挂在 Releases `v0.6.13`），包名 `com.coocaa.iptv`
 - 设置 → 关于与按键说明 → 检测更新，可检查并下载最新版
+- 当前版本：**0.6.13**（versionCode 45）
 
 ## MusicTV
 
 电视端音乐播放器，源码仓库 `Chanjie028/MusicTV`（私有）。
 
 - 包名：`com.carmusic.tv`，遥控器操作，七个板块：首页 / 推荐 / 分类 / 曲库 / 儿歌 / K歌 / MV
-- 更新清单：`musictv.json`
-- 安装包：`MusicTV-<版本>.apk`
+- 更新清单：`MusicTV/musictv.json`
+- 安装包：`MusicTV/MusicTV-5.1.39.apk`
 - 当前版本：**5.1.39**（versionCode 99）
 
 ## CarMusic
@@ -40,9 +69,13 @@ Android IPTV 直播播放软件，一套代码两个版本，功能一致：
 | 手机版 | `com.jie.carmusic` | 手机 / 平板 / 普通 Android |
 | 车机版 | `com.hcn.AutoMediaPlayer` | 车机原厂媒体壳（并入内置媒体进程） |
 
-- 更新清单：`carmusic.json`（手机版）、`carmusic-hcn.json`（车机版）
-- 安装包：`CarMusic-<版本>-phone.apk` / `CarMusic-<版本>-hcn.apk`
+- 更新清单：`CarMusic/carmusic.json`（手机版）、`CarMusic/carmusic-hcn.json`（车机版）
+- 安装包：`CarMusic/CarMusic-4.6.0-phone.apk` / `CarMusic/CarMusic-4.6.0-hcn.apk`
 - 当前版本：**4.6.0**（versionCode 38）
+
+## URL
+
+不放安装包，只放地址：`URL/download-urls.txt` 是所有 App 的清单与直链索引，另有 m3u 播放源等。
 
 ## 更新清单格式（myTV）
 
@@ -50,7 +83,9 @@ Android IPTV 直播播放软件，一套代码两个版本，功能一致：
 {
   "version": "1.9.17",
   "versionCode": 457,
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/myTV_1.9.17.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.17.apk",
   "description": "版本说明"
 }
 ```
+
+其余 App 清单同结构（CooTV 为 `versionName/versionCode/apkUrl/pageUrl`）。

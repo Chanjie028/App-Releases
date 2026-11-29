@@ -1,6 +1,6 @@
 {
   "version": "5.1.39",
   "versionCode": 99,
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MusicTV-5.1.39.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MusicTV/MusicTV-5.1.39.apk",
   "description": "MusicTV 5.1.39 电视版（com.carmusic.tv）：修复儿歌最近播放漏记——连播 / 下一首 / 遥控都会写入历史，进程启动即初始化记录；表演分类与三个儿歌平台扩充；有声扩为 8 类"
 }

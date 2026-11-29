@@ -1,0 +1,27 @@
+# App-Releases 地址索引（2026-11-30）
+# raw 直链加 ?t=时间戳 可绕过 CDN 缓存
+
+## MyTV（TV 版 com.coocaa.iptv / 手机版 com.mytv.iptv）1.9.17
+清单  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/latest.json
+清单  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/latest-mobile.json
+安装  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.17.apk
+安装  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.17_mobile.apk
+
+## CooTV（com.coocaa.iptv）0.6.13
+清单  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CooTV/cootv.json
+安装  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CooTV/CooTV-0.6.13.apk
+
+## MusicTV（com.carmusic.tv）5.1.39
+清单  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MusicTV/musictv.json
+安装  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MusicTV/MusicTV-5.1.39.apk
+
+## CarMusic（手机 com.jie.carmusic / 车机 com.hcn.AutoMediaPlayer）4.6.0
+清单  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CarMusic/carmusic.json
+清单  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CarMusic/carmusic-hcn.json
+安装  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CarMusic/CarMusic-4.6.0-phone.apk
+安装  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CarMusic/CarMusic-4.6.0-hcn.apk
+
+## 兼容地址（勿删）
+# 已安装的 myTV 轮询的是根目录这两个老地址，内容与 MyTV/ 下的清单一致
+https://raw.githubusercontent.com/Chanjie028/App-Releases/main/latest.json
+https://raw.githubusercontent.com/Chanjie028/App-Releases/main/latest-mobile.json
