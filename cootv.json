@@ -1,0 +1,8 @@
+{
+  "versionName": "0.6.13",
+  "versionCode": 45,
+  "apkUrl": "https://github.com/Chanjie028/App-Releases/releases/download/v0.6.13/CooTV-0.6.13.apk",
+  "pageUrl": "https://github.com/Chanjie028/App-Releases/releases/tag/v0.6.13",
+  "notes": "1. 4K 短暂缓冲不再闪屏（缓冲池 1.5s/4s、同频道重缓冲不贴冻结帧、遮片透明）\n2. 600ms 内瞬时缓冲静默处理，不弹换台面板\n3. 电视端 banner 为新版品牌图，桌面图标不变\n4. 发行与更新渠道统一到 App-Releases",
+  "sizeBytes": 6337348
+}
