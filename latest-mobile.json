@@ -1,0 +1,6 @@
+{
+  "version": "1.9.16",
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/MyTV-Releases/main/myTV_1.9.16_mobile.apk",
+  "description": "v1.9.16 手机版（com.mytv.iptv，独立签名）：激活页还原为 1.9.6 版浅色单页（TV 标识 + 欢迎语 + 激活码输入 + 单个激活按钮）",
+  "versionCode": 456
+}
