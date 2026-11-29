@@ -1,6 +1,6 @@
 {
-  "version": "1.9.16",
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/MyTV-Releases/main/myTV_1.9.16.apk",
-  "description": "v1.9.16 正式版（TV 版 com.coocaa.iptv，原签名）：激活页还原为 1.9.6 版浅色单页（TV 标识 + 欢迎语 + 激活码输入 + 单个激活按钮） / 新增手机版独立包 com.mytv.iptv（独立签名，可共存） / 更新检查按发行版分流",
-  "versionCode": 456
+  "version": "1.9.17",
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/myTV_1.9.17.apk",
+  "description": "v1.9.17 正式版（TV 版 com.coocaa.iptv）：清理工程内原作者标识与未使用图标位图 / 包名调整为中性命名 / 更新检查统一指向 App-Releases",
+  "versionCode": 457
 }
