@@ -22,6 +22,28 @@ Android IPTV 直播播放软件，一套代码两个版本，功能一致：
 - 安装包：`CooTV-<版本>.apk`（GitHub Releases），包名 `com.coocaa.iptv`
 - 设置 → 关于与按键说明 → 检测更新，可检查并下载最新版
 
+## MusicTV
+
+电视端音乐播放器，源码仓库 `Chanjie028/MusicTV`（私有）。
+
+- 包名：`com.carmusic.tv`，遥控器操作，七个板块：首页 / 推荐 / 分类 / 曲库 / 儿歌 / K歌 / MV
+- 更新清单：`musictv.json`
+- 安装包：`MusicTV-<版本>.apk`
+- 当前版本：**5.1.39**（versionCode 99）
+
+## CarMusic
+
+车机 / 手机音乐播放器，源码仓库 `Chanjie028/CarMusic`（私有），一套代码两个包：
+
+| 版本 | 包名 | 适用设备 |
+| --- | --- | --- |
+| 手机版 | `com.jie.carmusic` | 手机 / 平板 / 普通 Android |
+| 车机版 | `com.hcn.AutoMediaPlayer` | 车机原厂媒体壳（并入内置媒体进程） |
+
+- 更新清单：`carmusic.json`（手机版）、`carmusic-hcn.json`（车机版）
+- 安装包：`CarMusic-<版本>-phone.apk` / `CarMusic-<版本>-hcn.apk`
+- 当前版本：**4.6.0**（versionCode 38）
+
 ## 更新清单格式（myTV）
 
 ```json
