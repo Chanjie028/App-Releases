@@ -4,5 +4,5 @@
   "apkUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CooTV/CooTV-0.6.15.apk",
   "pageUrl": "https://github.com/Chanjie028/App-Releases/releases/tag/v0.6.15",
   "notes": "1. 信息面板的 FPS 改为实测渲染帧率，播放中每秒刷新；面板不再显示 IPv4/IPv6\n2. 右键线路列表里，当前在播线路显示实测帧率\n3. 4K 深缓冲改为按轨道判定（旧判定依赖容器帧率，实际从未生效）：4s/12s 并关闭按帧率切显示模式\n4. HDR 色彩模式只给 PQ/HLG 流，8bit 的 4K 直播留在 SDR 窗口\n5. 同一主机的多条候选线路不再并发竞速，避免组播代理被并发挤掉\n6. 新增 playback.diag：每 10 秒记录帧率、丢帧、缓冲余量、解码器与失败原因",
-  "sizeBytes": 6337343
+  "sizeBytes": 6337348
 }
