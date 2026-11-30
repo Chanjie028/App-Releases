@@ -1,9 +1,9 @@
 {
-  "versionName": "0.6.18",
-  "versionCode": 50,
-  "apkUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CooTV/CooTV-0.6.18.apk",
-  "pageUrl": "https://github.com/Chanjie028/App-Releases/releases/tag/v0.6.18",
-  "notes": "1. 修复换台面板滚到底部时最后一条频道被黑色半透明渐隐层遮住的问题\n2. 设置 → 播放与解码 新增「录制开关」；开启后长按遥控器左键开始/停止录制\n3. 录制沿用 myTV 原码方案：独立拉流直接写 .ts，不转码不封装，文件在 /sdcard/Rec；换台自动停止\n4. 录制中右下角显示红点与时长",
-  "sizeBytes": 6337483,
-  "sha256": "d82ae4ee802cb82c208c2109732d3649ed79642bde33e43de701f82a3a0bf1c2"
+  "versionName": "0.6.21",
+  "versionCode": 53,
+  "apkUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CooTV/CooTV-0.6.21.apk",
+  "pageUrl": "https://github.com/Chanjie028/App-Releases/releases/tag/v0.6.21",
+  "notes": "1. 换台面板改为光标钉在列表正中：上下移动时列表在光标下滑动，高亮光标本身不再跟着跑\n2. 列表滚到最前/最后、滚动被夹住之后，光标自然靠到列表的上边/下边，首尾不再留白\n3. 面板打开、定位当前频道时的滚动定位同样走这套居中夹边逻辑",
+  "sizeBytes": 6370154,
+  "sha256": "19af33aea27578a7771f15590953fc4170981cf2d017b2a96ab3ab76b6c541f7"
 }
