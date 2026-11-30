@@ -1,9 +1,9 @@
 {
-  "versionName": "0.6.17",
-  "versionCode": 49,
-  "apkUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CooTV/CooTV-0.6.17.apk",
-  "pageUrl": "https://github.com/Chanjie028/App-Releases/releases/tag/v0.6.17",
-  "notes": "1. 缓冲折中方案 3s/8s + 64MB 目标字节：兼顾 4K 50FPS 与 25FPS，起播门槛仍 1s\n2. 播放时左右键切换当前频道线路（循环，不写锁定）\n3. 长按右键打开线路选择面板；关于页快捷键说明同步更新",
-  "sizeBytes": 6337345,
-  "sha256": "a7a7c578b43163cfca144a34a21edc5c948ee6b9aa8b4d5d490767908f6ee939"
+  "versionName": "0.6.18",
+  "versionCode": 50,
+  "apkUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CooTV/CooTV-0.6.18.apk",
+  "pageUrl": "https://github.com/Chanjie028/App-Releases/releases/tag/v0.6.18",
+  "notes": "1. 修复换台面板滚到底部时最后一条频道被黑色半透明渐隐层遮住的问题\n2. 设置 → 播放与解码 新增「录制开关」；开启后长按遥控器左键开始/停止录制\n3. 录制沿用 myTV 原码方案：独立拉流直接写 .ts，不转码不封装，文件在 /sdcard/Rec；换台自动停止\n4. 录制中右下角显示红点与时长",
+  "sizeBytes": 6337483,
+  "sha256": "d82ae4ee802cb82c208c2109732d3649ed79642bde33e43de701f82a3a0bf1c2"
 }
