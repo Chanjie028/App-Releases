@@ -1,8 +1,8 @@
 {
-  "versionName": "0.6.13",
-  "versionCode": 45,
-  "apkUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CooTV/CooTV-0.6.13.apk",
-  "pageUrl": "https://github.com/Chanjie028/App-Releases/releases/tag/v0.6.13",
-  "notes": "1. 4K 短暂缓冲不再闪屏（缓冲池 1.5s/4s、同频道重缓冲不贴冻结帧、遮片透明）\n2. 600ms 内瞬时缓冲静默处理，不弹换台面板\n3. 电视端 banner 为新版品牌图，桌面图标不变\n4. 发行与更新渠道统一到 App-Releases",
-  "sizeBytes": 6337348
+  "versionName": "0.6.14",
+  "versionCode": 46,
+  "apkUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CooTV/CooTV-0.6.14.apk",
+  "pageUrl": "https://github.com/Chanjie028/App-Releases/releases/tag/v0.6.14",
+  "notes": "1. 修复 4K 25fps（北京卫视 4K）卡顿：该档位单独加深缓冲 3s/8s 并关闭按帧率切显示模式，其他 4K 维持原策略\n2. 换台信息面板把 IPv4 改成显示实际帧率\n3. 默认直播源改为 App-Releases/URL/gzsc.txt",
+  "sizeBytes": 6337340
 }
