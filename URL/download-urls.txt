@@ -7,9 +7,9 @@
 安装  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.17.apk
 安装  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.17_mobile.apk
 
-## CooTV（com.coocaa.iptv）0.6.13
+## CooTV（com.coocaa.iptv）0.6.15
 清单  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CooTV/cootv.json
-安装  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CooTV/CooTV-0.6.13.apk
+安装  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CooTV/CooTV-0.6.15.apk
 
 ## MusicTV（com.carmusic.tv）5.1.39
 清单  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MusicTV/musictv.json
