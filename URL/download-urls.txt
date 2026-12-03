@@ -1,7 +1,7 @@
 # App-Releases 地址索引（2026-11-30）
 # raw 直链加 ?t=时间戳 可绕过 CDN 缓存
 
-## MyTV（TV 版 com.coocaa.iptv / 手机版 com.mytv.iptv）1.9.17
+## MyTV（TV 版 com.coocaa.iptv / 手机版 com.mytv.iptv）1.9.26
 清单  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/latest.json
 清单  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/latest-mobile.json
 安装  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.17.apk

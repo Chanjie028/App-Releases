@@ -1,6 +1,6 @@
 {
-  "version": "1.9.17",
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.17_mobile.apk",
-  "description": "v1.9.17 手机版（com.mytv.iptv，独立签名）：与 TV 版功能一致，可与 TV 版共存安装",
-  "versionCode": 457
+  "version": "1.9.26",
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.26_Mobile.apk",
+  "description": "界面三：分类只显示一行，其他分类自动隐藏，上下键切换分类，播放信息自动下移。界面四：上下换台浮层改 CooTV 矩形毛玻璃信息条，分类失焦撤文字高光，去掉节目进度条。",
+  "versionCode": 466
 }
