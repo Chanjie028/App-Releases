@@ -1,6 +1,6 @@
 {
-  "version": "5.1.39",
-  "versionCode": 99,
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MusicTV/MusicTV-5.1.39.apk",
-  "description": "MusicTV 5.1.39 电视版（com.carmusic.tv）：修复儿歌最近播放漏记——连播 / 下一首 / 遥控都会写入历史，进程启动即初始化记录；表演分类与三个儿歌平台扩充；有声扩为 8 类"
+  "version": "5.1.40",
+  "versionCode": 100,
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MusicTV/MusicTV-5.1.40.apk",
+  "description": "MusicTV 5.1.40 电视版（com.carmusic.tv）：每日推荐 30 首按语种配比（英文 10%~30%、其它语种 0%~10%，其余中文）；儿歌播放页左右键改为移动光标、OK 才切集；新增「喜欢」左边圆形换肤钮，樱花少女 / 星空紫梦两套女孩风主题互切（焦点二级）"
 }

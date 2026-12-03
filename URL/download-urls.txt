@@ -11,9 +11,9 @@
 清单  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CooTV/cootv.json
 安装  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CooTV/CooTV-0.6.18.apk
 
-## MusicTV（com.carmusic.tv）5.1.39
+## MusicTV（com.carmusic.tv）5.1.40
 清单  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MusicTV/musictv.json
-安装  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MusicTV/MusicTV-5.1.39.apk
+安装  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MusicTV/MusicTV-5.1.40.apk
 
 ## CarMusic（手机 com.jie.carmusic / 车机 com.hcn.AutoMediaPlayer）4.6.0
 清单  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CarMusic/carmusic.json
