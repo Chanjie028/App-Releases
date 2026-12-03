@@ -1,6 +1,6 @@
 {
-  "version": "5.1.41",
-  "versionCode": 101,
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MusicTV/MusicTV-5.1.41.apk",
-  "description": "儿歌播放页：默认恢复「夜空蓝」原版界面；新增「樱花少女」整屏重做（蝴蝶结顶栏/泡泡按钮/心形进度旋钮），换肤钮内嵌另一套界面的立体缩略图，支持鼠标点击；上下键不再经过换肤。每日推荐语种配额改为英文5%~15%、其他语种0%~5%。修复首次打开每日推荐显示非推荐曲目（第二次才正确）。"
+  "version": "5.1.42",
+  "versionCode": 102,
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MusicTV/MusicTV-5.1.42.apk",
+  "description": "全套图标换成珊瑚粉音符（桌面图标/电视横幅/首页 logo）；清理旧的无用图标。儿歌页「樱花少女」改为简洁版（去装饰，统一圆角，纯色按钮/细进度条）；右上角换肤改成内嵌另一套界面的立体小坑，支持鼠标点击。每日推荐的外语种歌曲改为随机插在列表中间。"
 }
