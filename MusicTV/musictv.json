@@ -1,6 +1,6 @@
 {
-  "version": "5.1.42",
-  "versionCode": 102,
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MusicTV/MusicTV-5.1.42.apk",
-  "description": "全套图标换成珊瑚粉音符（桌面图标/电视横幅/首页 logo）；清理旧的无用图标。儿歌页「樱花少女」改为简洁版（去装饰，统一圆角，纯色按钮/细进度条）；右上角换肤改成内嵌另一套界面的立体小坑，支持鼠标点击。每日推荐的外语种歌曲改为随机插在列表中间。"
+  "version": "5.1.43",
+  "versionCode": 103,
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MusicTV/MusicTV-5.1.43.apk",
+  "description": "儿歌播放页粉色皮肤重做第三版「草莓奶霜」：浅色奶油粉渐变底 + 纯白左卡 + 珊瑚粉实心按钮，替换上一版深莓/暗粉配色；换肤按钮重新设计为顶栏双色胶囊开关（左右两格分别是两套皮肤的缩略 + 白色滑块指示当前皮肤），命中框外扩 10px，鼠标点击与触摸都能直接切换。"
 }
