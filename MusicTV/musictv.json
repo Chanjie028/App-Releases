@@ -1,6 +1,6 @@
 {
-  "version": "5.1.43",
-  "versionCode": 103,
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MusicTV/MusicTV-5.1.43.apk",
-  "description": "儿歌播放页粉色皮肤重做第三版「草莓奶霜」：浅色奶油粉渐变底 + 纯白左卡 + 珊瑚粉实心按钮，替换上一版深莓/暗粉配色；换肤按钮重新设计为顶栏双色胶囊开关（左右两格分别是两套皮肤的缩略 + 白色滑块指示当前皮肤），命中框外扩 10px，鼠标点击与触摸都能直接切换。"
+  "version": "5.1.44",
+  "versionCode": 104,
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MusicTV/MusicTV-5.1.44.apk",
+  "description": "儿歌粉色皮肤重做为深底女孩风「莓莓童话」：深莓渐变底（护眼、低亮度星点）＋蝴蝶结（logo 角/封面角）、左卡上沿蕾丝花边、顶栏小彩旗、播放键聚焦时冒小星星、进度旋钮白圆粉心，粉色只做点缀不再铺满屏。换肤按钮重做为蝴蝶结胶囊：左蝴蝶结 + 「换肤」字样 + 右侧两颗主题圆点（当前皮肤套白环），整颗 122×40、命中框外扩 10px，鼠标点击与触摸都能直接切换。"
 }
