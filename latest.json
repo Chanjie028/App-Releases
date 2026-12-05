@@ -1,6 +1,6 @@
 {
-  "version": "1.9.33",
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.33.apk",
-  "description": "1.9.33（TV 版）：界面一默认关闭台标，界面二/三/四默认开启台标；界面四换台面板单排改为 6 个、矩形框高度不变、台标等比放大；频道分类菜单与线路/设置菜单改深色玻璃底+更清楚的描边，明亮画面下也看得清。",
-  "versionCode": 473
+  "version": "1.9.34",
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.34.apk",
+  "description": "1.9.34（TV 版）：界面四换台卡片按参考图重排：台标放大居中、频道名、当前节目名、底部节目进度条；卡片比例 0.78。撤销上个版本的两条胶囊深色玻璃改法，只把「频道分类」和「线路与收藏/设置」的文字颜色加深一点。",
+  "versionCode": 474
 }
