@@ -1,6 +1,6 @@
 {
-  "version": "1.9.31",
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.31.apk",
-  "description": "1.9.31（TV 版）：桌面图标换为「青碧」配色（圆角青碧底 + 白色电视机图标，自适应图标/五档 mipmap/TV banner 全部同步）；修复退回桌面或切到其它应用后应用被反复拉回前台：退到后台时同样记录离开时间，30 秒内忽略酷开「开机/进 IPTV」通道的自动拉起，开机自启增加 1 分钟防抖。",
-  "versionCode": 471
+  "version": "1.9.32",
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.32.apk",
+  "description": "1.9.32（TV 版）：图标换成「赛博青」（青亮底 + 深色电视机图标，自适应/五档 mipmap/TV banner 同步）；界面三开启单行显示分类后，确定键直接呼出换台面板，不再显示当前节目信息区；界面四在一倍显示时频道列表一行露出 6.5 个卡片，分类栏与「线路与收藏/设置」胶囊缩小 1/4；选到界面一时默认关闭台标显示，界面一换台面板里英文与数字不再加粗（中文保持加粗）。",
+  "versionCode": 472
 }
