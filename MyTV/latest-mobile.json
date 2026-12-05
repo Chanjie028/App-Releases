@@ -1,6 +1,6 @@
 {
-  "version": "1.9.30",
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.30_Mobile.apk",
-  "description": "1.9.30（手机版）：界面四高亮不透明度改为 50%，分类栏左右键循环游走并延伸到「线路与收藏 / 设置」，取消「全部」分类；界面三单行模式底部留出 20dp 间距，不再贴屏幕边缘。",
-  "versionCode": 470
+  "version": "1.9.31",
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.31_Mobile.apk",
+  "description": "1.9.31（手机版）：桌面图标换为「青碧」配色（圆角青碧底 + 白色电视机图标，自适应图标/五档 mipmap/TV banner 全部同步）；修复退回桌面或切到其它应用后应用被反复拉回前台：退到后台时同样记录离开时间，30 秒内忽略酷开「开机/进 IPTV」通道的自动拉起，开机自启增加 1 分钟防抖。",
+  "versionCode": 471
 }
