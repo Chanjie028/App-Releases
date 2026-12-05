@@ -1,6 +1,6 @@
 {
-  "version": "1.9.42",
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.42_Mobile.apk",
-  "description": "1.9.42：界面三「单行显示分类」时，列表底部与屏幕之间在多行同等间距的基础上再额外增加 10dp，卡片不再贴边。",
-  "versionCode": 482
+  "version": "1.9.43",
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.43_Mobile.apk",
+  "description": "1.9.43：界面四换台面板的毛玻璃恢复上一版的层次（elevation 软阴影 + 冷雾渐变 + 0.7dp 色散描边），撤销 1.9.41 改成纯绘制柔光的做法——电视实拍上那种画法发平、有塑料感。",
+  "versionCode": 483
 }
