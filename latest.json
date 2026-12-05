@@ -1,6 +1,6 @@
 {
-  "version": "1.9.17",
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.17.apk",
-  "description": "v1.9.17 正式版（TV 版 com.coocaa.iptv）：清理工程内原作者标识与未使用图标位图 / 包名调整为中性命名 / 更新检查统一指向 App-Releases",
-  "versionCode": 457
+  "version": "1.9.30",
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.30.apk",
+  "description": "1.9.30（TV 版）：界面四高亮不透明度改为 50%，分类栏左右键循环游走并延伸到「线路与收藏 / 设置」，取消「全部」分类；界面三单行模式底部留出 20dp 间距，不再贴屏幕边缘。",
+  "versionCode": 470
 }
