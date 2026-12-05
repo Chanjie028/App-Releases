@@ -7,7 +7,7 @@
 
 ```
 App-Releases/
-├── MyTV/          myTV 1.9.32         TV 版 + 手机版（com.coocaa.iptv / com.mytv.iptv）
+├── MyTV/          myTV 1.9.33         TV 版 + 手机版（com.coocaa.iptv / com.mytv.iptv）
 ├── CooTV/         CooTV 0.6.13        com.coocaa.iptv
 ├── MusicTV/       MusicTV 5.1.39      com.carmusic.tv
 ├── CarMusic/      CarMusic 4.6.0      手机版 com.jie.carmusic / 车机版 com.hcn.AutoMediaPlayer
@@ -41,8 +41,8 @@ Android IPTV 直播播放软件，一套代码两个版本，功能一致：
 | 手机版 | `com.mytv.iptv` | 手机 / 平板 | 竖屏触摸，可与 TV 版共存 |
 
 - 更新清单：`MyTV/latest.json`（TV 版）、`MyTV/latest-mobile.json`（手机版）
-- 安装包：`MyTV/myTV_1.9.32.apk` / `MyTV/myTV_1.9.32_Mobile.apk`（同时挂在 Releases `v1.9.32`）
-- 当前版本：**1.9.32**（versionCode 472）
+- 安装包：`MyTV/myTV_1.9.33.apk` / `MyTV/myTV_1.9.33_Mobile.apk`（同时挂在 Releases `v1.9.33`）
+- 当前版本：**1.9.33**（versionCode 473）
 
 ## CooTV
 
@@ -81,9 +81,9 @@ Android IPTV 直播播放软件，一套代码两个版本，功能一致：
 
 ```json
 {
-  "version": "1.9.32",
-  "versionCode": 472,
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.32.apk",
+  "version": "1.9.33",
+  "versionCode": 473,
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.33.apk",
   "description": "版本说明"
 }
 ```

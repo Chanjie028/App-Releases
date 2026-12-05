@@ -1,6 +1,6 @@
 {
-  "version": "1.9.32",
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.32_Mobile.apk",
-  "description": "1.9.32（手机版）：图标换成「赛博青」（青亮底 + 深色电视机图标，自适应/五档 mipmap/TV banner 同步）；界面三开启单行显示分类后，确定键直接呼出换台面板，不再显示当前节目信息区；界面四在一倍显示时频道列表一行露出 6.5 个卡片，分类栏与「线路与收藏/设置」胶囊缩小 1/4；选到界面一时默认关闭台标显示，界面一换台面板里英文与数字不再加粗（中文保持加粗）。",
-  "versionCode": 472
+  "version": "1.9.33",
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.33_Mobile.apk",
+  "description": "1.9.33（手机版）：界面一默认关闭台标，界面二/三/四默认开启台标；界面四换台面板单排改为 6 个、矩形框高度不变、台标等比放大；频道分类菜单与线路/设置菜单改深色玻璃底+更清楚的描边，明亮画面下也看得清。",
+  "versionCode": 473
 }
