@@ -1,6 +1,6 @@
 {
-  "version": "1.9.43",
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.43_Mobile.apk",
-  "description": "1.9.43：界面四换台面板的毛玻璃恢复上一版的层次（elevation 软阴影 + 冷雾渐变 + 0.7dp 色散描边），撤销 1.9.41 改成纯绘制柔光的做法——电视实拍上那种画法发平、有塑料感。",
-  "versionCode": 483
+  "version": "1.9.45",
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.45_Mobile.apk",
+  "description": "1.9.45：界面四顶部工具条的高亮改成一块统一的游走玻璃——分类 → 线路 → 设置 一路连续滑过去（从左到右 / 从右到左都跟随方向），循环回头（首个分类再往左、设置再往右）先滑出屏幕再换另一侧滑进来；同时修掉分类与设置两处同时高亮的重复。液态毛玻璃外观保持 1.9.40 版本。",
+  "versionCode": 485
 }
