@@ -1,6 +1,6 @@
 {
-  "version": "1.9.34",
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.34.apk",
-  "description": "1.9.34（TV 版）：界面四换台卡片按参考图重排：台标放大居中、频道名、当前节目名、底部节目进度条；卡片比例 0.78。撤销上个版本的两条胶囊深色玻璃改法，只把「频道分类」和「线路与收藏/设置」的文字颜色加深一点。",
-  "versionCode": 474
+  "version": "1.9.35",
+  "description": "1.9.35（TV 版）：1.9.35：界面四频道卡片宽高统一固定（不再按一行 N 个反推），列表长度自然延伸；线路角标取消胶囊底色；在播频道取消「直播」字样，收藏标记改为心形 ❤；频道分类导航栏文字改为纯白。",
+  "versionCode": 475,
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.35.apk"
 }
