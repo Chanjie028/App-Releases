@@ -1,6 +1,6 @@
 {
-  "version": "1.9.35",
-  "description": "1.9.35（手机版）：1.9.35：界面四频道卡片宽高统一固定（不再按一行 N 个反推），列表长度自然延伸；线路角标取消胶囊底色；在播频道取消「直播」字样，收藏标记改为心形 ❤；频道分类导航栏文字改为纯白。",
-  "versionCode": 475,
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.35_Mobile.apk"
+  "version": "1.9.39",
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.39_Mobile.apk",
+  "description": "1.9.39（手机版）：1.9.39：界面四「线路」按钮直接弹出线路选择面板，列表里长按左键同样弹出；线路/设置按钮文字改纯白；卡片聚焦放大不再被左边缘裁掉；图标换成银灰，自适应图标按原始比例不放大。",
+  "versionCode": 479
 }
