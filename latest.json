@@ -1,6 +1,6 @@
 {
-  "version": "1.9.40",
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.40.apk",
-  "description": "1.9.40（TV 版）：手机版去掉创维开机自启并允许自由旋转（电视包仍锁横屏）；在线检测更新改为 atom/API/raw/jsDelivr 四源竞速并区分 TV 与手机资产，修「检测更新失败」；默认远程直播源多镜像并发加载，明显更快；图标换成蔚蓝满版无透明；CHC 动作影院等频道补上台标别名匹配。",
-  "versionCode": 480
+  "version": "1.9.41",
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.41.apk",
+  "description": "1.9.41（TV 版）：界面三多行显示同样隐藏当前播放频道信息；单行列表卡片底部与屏幕距离对齐多行；界面四撤销分类栏 3/4 缩放，「线路」直接显示当前线路（如 线路 2/3），线路/设置改为与分类一致的游走高亮；换台面板毛玻璃改用纯绘制柔光，去掉 elevation 阴影，统一电视与模拟器表现。",
+  "versionCode": 481
 }
