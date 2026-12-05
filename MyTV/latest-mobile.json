@@ -1,6 +1,6 @@
 {
-  "version": "1.9.41",
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.41_Mobile.apk",
-  "description": "1.9.41（手机版）：界面三多行显示同样隐藏当前播放频道信息；单行列表底部间距对齐多行；界面四分类栏恢复原始大小，「线路」显示当前线路进度（线路 x/y），线路/设置改为游走高亮；毛玻璃去掉 elevation 阴影改纯绘制柔光，统一不同设备表现。",
-  "versionCode": 481
+  "version": "1.9.42",
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.42_Mobile.apk",
+  "description": "1.9.42：界面三「单行显示分类」时，列表底部与屏幕之间在多行同等间距的基础上再额外增加 10dp，卡片不再贴边。",
+  "versionCode": 482
 }
