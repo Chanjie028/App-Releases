@@ -1,6 +1,6 @@
 {
-  "version": "1.9.48",
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.48.apk",
-  "description": "1.9.48：图标自适应前景改满版实心底（四角已铺实，无透明图层/接缝）；撤销界面三/四上一版错误的「上浮取消+上下留白」，恢复原样式，改为把焦点卡片滚到屏幕左右居中；界面四导航高亮跨栏时从当前分类右边框滑出、从线路左侧边框滑入（反向相反）；界面四换台信息面板整体上抬、高度略收窄。",
-  "versionCode": 488
+  "version": "1.9.49",
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.49.apk",
+  "description": "1.9.49：修界面四导航栏高亮块尺寸异常（px/dp 单位混用）；导航高亮跨栏双向衔接——末个分类向右从右边框收走、线路从左边框展开，收藏向左从左边框收走、设置从右边框展开（反向同理）；界面四换台信息条高度收窄并上移靠中；收藏栏为空时不再把导航栏与设置栏整体顶起。",
+  "versionCode": 489
 }
