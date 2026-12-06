@@ -1,6 +1,6 @@
 {
-  "version": "1.9.47",
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.47_Mobile.apk",
-  "description": "1.9.47：图标换「荧光绿」（#22C55E 满版实心底，无透明图层）；界面二开启台标时频道列表加宽 20px；界面四动作区高亮滑块带方向感（分类→线路向右推进，线路→分类向左退场）；界面三/界面四频道卡片高亮视觉居中；界面一换台面板文字统一 SemiBold（去掉合成加粗）；清理工程内旧日志与旧安装包。",
-  "versionCode": 487
+  "version": "1.9.48",
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.48_Mobile.apk",
+  "description": "1.9.48：图标自适应前景改满版实心底（四角已铺实，无透明图层/接缝）；撤销界面三/四上一版错误的「上浮取消+上下留白」，恢复原样式，改为把焦点卡片滚到屏幕左右居中；界面四导航高亮跨栏时从当前分类右边框滑出、从线路左侧边框滑入（反向相反）；界面四换台信息面板整体上抬、高度略收窄。",
+  "versionCode": 488
 }
