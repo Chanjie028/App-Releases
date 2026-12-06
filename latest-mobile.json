@@ -1,6 +1,6 @@
 {
   "version": "1.9.46",
   "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.46_Mobile.apk",
-  "description": "1.9.46：界面二打开台标显示时频道列表板块加宽100像素；界面四顶部工具条的游走高亮只允许在导航框内部移动（不再滑出屏幕换侧）。",
+  "description": "1.9.46：图标换青碧（满版实心底、无透明边）；手机版 TV 界面默认横屏；设置-界面 删除「长按左右键」开关；界面一换台面板中英文都加粗；默认直播源改到 App-Releases/URL/gzsc.txt；界面四高亮只在导航框（或设置框）内部移动，不再滑出画面。",
   "versionCode": 486
 }
