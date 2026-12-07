@@ -1,6 +1,6 @@
 {
-  "version": "1.9.49",
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.49_Mobile.apk",
-  "description": "1.9.49：修界面四导航栏高亮块尺寸异常（px/dp 单位混用）；导航高亮跨栏双向衔接——末个分类向右从右边框收走、线路从左边框展开，收藏向左从左边框收走、设置从右边框展开（反向同理）；界面四换台信息条高度收窄并上移靠中；收藏栏为空时不再把导航栏与设置栏整体顶起。",
-  "versionCode": 489
+  "version": "1.9.50",
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.50_Mobile.apk",
+  "description": "1.9.50：新增「界面五」——参考 Kyant0/AndroidLiquidGlass(Backdrop) 的玻璃配方自绘真折射液态玻璃：AGSL RuntimeShader 做球面折射+边缘色散+提饱和，画面用 PixelCopy 直接采样视频层（SurfaceView 也能采），玻璃后是真实直播画面而不是叠色块；设置-界面 可在 界面一/二/三/四/界面五 之间循环。",
+  "versionCode": 490
 }
