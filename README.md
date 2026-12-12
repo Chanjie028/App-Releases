@@ -11,6 +11,7 @@ App-Releases/
 ├── CooTV/         CooTV 0.6.13        com.coocaa.iptv
 ├── MusicTV/       MusicTV 5.1.39      com.carmusic.tv
 ├── CarMusic/      CarMusic 4.6.0      手机版 com.jie.carmusic / 车机版 com.hcn.AutoMediaPlayer
+├── SmsForwarder/  短信转发器通道图标（icons/：闲鱼 · 微信 · 小红书）
 ├── URL/           链接类资源（下载直链索引、m3u 播放源、订阅地址）
 ├── latest.json            兼容地址：已装 myTV 轮询的旧路径，内容同 MyTV/latest.json，勿删
 ├── latest-mobile.json     同上（手机版）
@@ -25,6 +26,7 @@ App-Releases/
 | `CooTV-<版本>.apk` / `cootv.json` | `CooTV/` |
 | `MusicTV-<版本>.apk` / `musictv.json` | `MusicTV/` |
 | `CarMusic-<版本>-phone.apk` / `-hcn.apk` / `carmusic*.json` | `CarMusic/` |
+| `SmsForwarder/icons/*.png` / `*.jpg`（通道图标） | `SmsForwarder/icons/` |
 | `*.m3u` / `*.txt` / 其它纯链接清单 | `URL/` |
 
 **保留策略**：每个分类目录只保留**当前版本**的安装包和清单，发新版时删掉旧包
@@ -76,6 +78,20 @@ Android IPTV 直播播放软件，一套代码两个版本，功能一致：
 ## URL
 
 不放安装包，只放地址：`URL/download-urls.txt` 是所有 App 的清单与直链索引，另有 m3u 播放源等。
+
+## SmsForwarder
+
+短信转发器（`cn.ppps.forwarder`）通道图标，统一放 `SmsForwarder/icons/`，直接按 raw 地址配到通道上：
+
+| 文件 | 内容 | 用途 |
+| --- | --- | --- |
+| `idlefish.png` | 闲鱼（黄底，512×512） | 本体闲鱼通道 |
+| `idlefish-cat.jpg` | 闲鱼 + 小猫（1024×1024） | 分身闲鱼通道 |
+| `wechat.png` | 微信（绿底，512×512） | 微信通道 |
+| `wechat-home.jpg` | 微信 + 小房子（蓝底，1600×1600） | 家庭/家庭群通道 |
+| `xiaohongshu.png` | 小红书（红底，512×512） | 小红书通道 |
+
+raw 前缀：`https://raw.githubusercontent.com/Chanjie028/App-Releases/main/SmsForwarder/icons/`
 
 ## 更新清单格式（myTV）
 
