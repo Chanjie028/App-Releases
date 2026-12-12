@@ -11,7 +11,7 @@ App-Releases/
 ├── CooTV/         CooTV 0.6.13        com.coocaa.iptv
 ├── MusicTV/       MusicTV 5.1.39      com.carmusic.tv
 ├── CarMusic/      CarMusic 4.6.0      手机版 com.jie.carmusic / 车机版 com.hcn.AutoMediaPlayer
-├── SmsForwarder/  短信转发器通道图标（icons/：闲鱼 · 微信 · 小红书）
+├── SmsForwarder/  短信转发器通道图标（icons/：闲鱼 · 微信 · 小红书 · 通话 · 短信）
 ├── URL/           链接类资源（下载直链索引、m3u 播放源、订阅地址）
 ├── latest.json            兼容地址：已装 myTV 轮询的旧路径，内容同 MyTV/latest.json，勿删
 ├── latest-mobile.json     同上（手机版）
@@ -90,6 +90,8 @@ Android IPTV 直播播放软件，一套代码两个版本，功能一致：
 | `wechat.png` | 微信（绿底，512×512） | 微信通道 |
 | `wechat-home.jpg` | 微信 + 小房子（蓝底，1600×1600） | 家庭/家庭群通道 |
 | `xiaohongshu.png` | 小红书（红底，512×512） | 小红书通道 |
+| `call.png` | 电话听筒（绿底，512×512） | 通话通道 |
+| `sms.png` | 消息气泡（蓝底，512×512） | 短信通道 |
 
 raw 前缀：`https://raw.githubusercontent.com/Chanjie028/App-Releases/main/SmsForwarder/icons/`
 
