@@ -1,9 +1,9 @@
 {
-  "versionName": "0.6.21",
-  "versionCode": 53,
-  "apkUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CooTV/CooTV-0.6.21.apk",
-  "pageUrl": "https://github.com/Chanjie028/App-Releases/releases/tag/v0.6.21",
-  "notes": "1. 换台面板改为光标钉在列表正中：上下移动时列表在光标下滑动，高亮光标本身不再跟着跑\n2. 列表滚到最前/最后、滚动被夹住之后，光标自然靠到列表的上边/下边，首尾不再留白\n3. 面板打开、定位当前频道时的滚动定位同样走这套居中夹边逻辑",
-  "sizeBytes": 6370154,
-  "sha256": "19af33aea27578a7771f15590953fc4170981cf2d017b2a96ab3ab76b6c541f7"
+  "versionName": "0.6.32",
+  "versionCode": 64,
+  "apkUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CooTV/CooTV-0.6.32.apk",
+  "pageUrl": "https://github.com/Chanjie028/App-Releases/releases/tag/v0.6.32",
+  "notes": "1. 退出/回桌面改为直接跳当前系统桌面（Aerial），修复「按返回退出先回酷开桌面、再被弹回 Aerial」的来回跳\n2. 换台面板翻页机制重建：末页最后几行不再被挤出可视区\n3. 左侧抽屉分页按可视区实际行数动态计算，不同分辨率不再误判翻页\n4. 频道管理新增「全部」分类（默认关闭）；修复选 4K 频道被静默替换成 1080p 频道\n5. 频道序号统一按全部列表顺序编号",
+  "sizeBytes": 6370157,
+  "sha256": "b4e6b96f0c29656db87f394a0240a2d0b8030d1de2e3354b1e5f092b0a82bdb2"
 }

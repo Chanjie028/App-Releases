@@ -8,7 +8,7 @@
 ```
 App-Releases/
 ├── MyTV/          myTV 1.9.51         TV 版 + 手机版（com.coocaa.iptv / com.mytv.iptv）
-├── CooTV/         CooTV 0.6.13        com.coocaa.iptv
+├── CooTV/         CooTV 0.6.32        com.coocaa.iptv
 ├── MusicTV/       MusicTV 5.1.39      com.carmusic.tv
 ├── CarMusic/      CarMusic 4.6.0      手机版 com.jie.carmusic / 车机版 com.hcn.AutoMediaPlayer
 ├── SmsForwarder/  短信转发器通道图标（icons/：闲鱼 · 微信 · 小红书 · 通话 · 短信）
@@ -49,9 +49,9 @@ Android IPTV 直播播放软件，一套代码两个版本，功能一致：
 ## CooTV
 
 - 更新清单：`CooTV/cootv.json`
-- 安装包：`CooTV/CooTV-0.6.13.apk`（同时挂在 Releases `v0.6.13`），包名 `com.coocaa.iptv`
+- 安装包：`CooTV/CooTV-0.6.32.apk`（同时挂在 Releases `v0.6.32`），包名 `com.coocaa.iptv`
 - 设置 → 关于与按键说明 → 检测更新，可检查并下载最新版
-- 当前版本：**0.6.13**（versionCode 45）
+- 当前版本：**0.6.32**（versionCode 64）
 
 ## MusicTV
 
