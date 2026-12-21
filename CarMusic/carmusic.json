@@ -1,6 +1,6 @@
 {
-  "version": "4.6.1",
-  "versionCode": 39,
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CarMusic/CarMusic-4.6.1-phone.apk",
-  "description": "修复启动后偶发不自动播放、播放键无反应（需上下曲才恢复）；修复在线音乐排行榜板块不显示封面（补齐榜单大图并首曲专辑图兜底）；歌词背景新增默认纯色、极光夜色、星轨暗夜三种，共五种循环切换；歌词手动拖动只允许在歌词板块内（顶栏下滑不误触）；左侧歌曲列表5秒自动隐藏，歌词/进度/播放工具栏全屏展开，屏幕左缘悬浮胶囊点击恢复列表。"
+  "version": "4.6.5",
+  "versionCode": 43,
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CarMusic/CarMusic-4.6.5-phone.apk",
+  "description": "打开 App 自动检测新版本，发现新版后后台下载并自动安装（车机有 root 静默安装并自动拉起）；车机左侧悬浮胶囊改为圆形滚动碟片，中心显示当前歌曲封面并带小圆镂空，暂停停转，长按 3 秒退出全屏且侧边栏常显，冷启动 5 秒自动进入全屏；默认皮肤统一为纯色，皮肤切换触摸区加大、连续点击提示不再滞后。"
 }
