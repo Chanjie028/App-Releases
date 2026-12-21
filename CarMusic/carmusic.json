@@ -1,6 +1,6 @@
 {
-  "version": "4.6.6",
-  "versionCode": 44,
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CarMusic/CarMusic-4.6.6-phone.apk",
-  "description": "打开 App 自动检测更新：改走 App-Releases 清单（车机 hcn 版 carmusic-hcn.json），新版自动后台下载并静默安装、自动拉起；修复车机 Android 5.1 旧 CA 导致 GitHub raw 证书校验失败（更新通道单独放宽 TLS，raw 不可用仍自动切 jsDelivr）；碟片中心显示当前歌曲封面并带小圆镂空，暂停停转，长按 3 秒退出全屏常显侧栏，冷启动 5 秒自动全屏；默认皮肤为纯色，切换触摸区加大、连续点击提示不滞后。"
+  "version": "4.6.7",
+  "versionCode": 45,
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CarMusic/CarMusic-4.6.7-phone.apk",
+  "description": "打开 App 自动检测更新：读取 App-Releases 清单（车机 carmusic-hcn.json），新版后台下载并自动静默安装后自动拉起（车机通过 setuid 助手 su 安装，无 root 走系统安装确认并接收回调）；更新通道兼容 Android 5.1 老 CA 证书，raw 失败自动切 jsDelivr；圆形封面滚动碟片（中心小圆镂空、暂停停转、长按 3 秒退出全屏常显侧栏、冷启动 5 秒全屏）；默认纯色皮肤、切换触摸区加大、连续点击提示不滞后。"
 }
