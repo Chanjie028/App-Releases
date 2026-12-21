@@ -15,11 +15,11 @@
 清单  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MusicTV/musictv.json
 安装  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MusicTV/MusicTV-5.1.48.apk
 
-## CarMusic（手机 com.jie.carmusic / 车机 com.hcn.AutoMediaPlayer）4.6.0
+## CarMusic（手机 com.jie.carmusic / 车机 com.hcn.AutoMediaPlayer）4.6.1
 清单  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CarMusic/carmusic.json
 清单  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CarMusic/carmusic-hcn.json
-安装  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CarMusic/CarMusic-4.6.0-phone.apk
-安装  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CarMusic/CarMusic-4.6.0-hcn.apk
+安装  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CarMusic/CarMusic-4.6.1-phone.apk
+安装  https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CarMusic/CarMusic-4.6.1-phone.apk
 
 ## 兼容地址（勿删）
 # 已安装的 myTV 轮询的是根目录这两个老地址，内容与 MyTV/ 下的清单一致

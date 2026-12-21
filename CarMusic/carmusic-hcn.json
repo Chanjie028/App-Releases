@@ -1,6 +1,6 @@
 {
-  "version": "4.6.0",
-  "versionCode": 38,
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CarMusic/CarMusic-4.6.0-hcn.apk",
-  "description": "CarMusic 4.6.0 车机版（com.hcn.AutoMediaPlayer）：并入原厂媒体壳，屏保 / 桌面卡片正常，与手机版功能一致"
+  "version": "4.6.1",
+  "versionCode": 39,
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CarMusic/CarMusic-4.6.1-hcn.apk",
+  "description": "修复启动后偶发不自动播放、播放键无反应（需上下曲才恢复）；修复在线音乐排行榜板块不显示封面（补齐榜单大图并首曲专辑图兜底）；歌词背景新增默认纯色、极光夜色、星轨暗夜三种，共五种循环切换；歌词手动拖动只允许在歌词板块内（顶栏下滑不误触）；左侧歌曲列表5秒自动隐藏，歌词/进度/播放工具栏全屏展开，屏幕左缘悬浮胶囊点击恢复列表。"
 }
