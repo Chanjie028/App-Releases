@@ -1,6 +1,6 @@
 {
-  "version": "1.9.51",
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.51_Mobile.apk",
-  "description": "1.9.51：界面五按 Kyant0/AndroidLiquidGlass 源码逐条移植——vibrancy(饱和1.5) + blur(8dp) + lens(24dp/24dp) 折射 + 7 段光谱色散 + Highlight(45°、falloff 1、Plus 混合) 内缘高光 + InnerShadow + 0x66121212 容器色，玻璃后面是 PixelCopy 抓到的实时视频画面。",
-  "versionCode": 491
+  "version": "1.9.52",
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/MyTV/myTV_1.9.52_Mobile.apk",
+  "description": "1.9.52：修复「仓库里更新了节目订阅，MyTV 却看不到新频道」——① TXT 解析兼容漏写分隔符的「频道名http://地址」行（例如 贵州卫视4Khttp://...）；② 默认远程源不再被 24 小时缓存挡住，每次启动都会向仓库校验（5 分钟内才用缓存，网络失败回落上次缓存）；③ 默认源镜像改为同一个 App-Releases/URL/gzsc.txt，raw 直连 1.5 秒内回来优先用最新内容，超时才用 CDN 镜像。",
+  "versionCode": 492
 }
