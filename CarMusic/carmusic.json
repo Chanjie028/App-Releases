@@ -1,6 +1,6 @@
 {
-  "version": "4.6.8",
-  "versionCode": 46,
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CarMusic/CarMusic-4.6.8-phone.apk",
-  "description": "黑胶唱片长按3秒环形加载动画（含封面加载中旋转弧）；播放中无操作5秒进入全屏，暂停不进全屏；修复从音乐库返回播放页全屏状态下控件错位变形；版本 4.6.8/46。"
+  "version": "4.7.0",
+  "versionCode": 48,
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CarMusic/CarMusic-4.7.0-phone.apk",
+  "description": "在线音乐修复与提速：酷我搜索/直链优先（QQ 搜索接口返回500已降级为兜底并冷却10分钟）；NAS网关不可达快速熔断不再卡超时；试听/失败曲自动换完整版并自动跳下一首；修复车机在线列表失败被切回本地；修复其他音源/语音打断后不恢复（瞬态与导航压低、车机永久失焦1.5秒后自动续播，且修正自身切源宽限期）。版本 4.7.0/48。"
 }
