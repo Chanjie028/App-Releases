@@ -1,6 +1,6 @@
 {
-  "version": "4.7.0",
-  "versionCode": 48,
-  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CarMusic/CarMusic-4.7.0-hcn.apk",
-  "description": "在线音乐修复与提速：酷我搜索/直链优先（QQ 搜索接口返回500已降级为兜底并冷却10分钟）；NAS网关不可达快速熔断不再卡超时；试听/失败曲自动换完整版并自动跳下一首；修复车机在线列表失败被切回本地；修复其他音源/语音打断后不恢复（瞬态与导航压低、车机永久失焦1.5秒后自动续播，且修正自身切源宽限期）。版本 4.7.0/48。"
+  "version": "4.7.1",
+  "versionCode": 49,
+  "downloadUrl": "https://raw.githubusercontent.com/Chanjie028/App-Releases/main/CarMusic/CarMusic-4.7.1-hcn.apk",
+  "description": "在线播放仍失败的修复：新增本地流中转 StreamProxy（MediaPlayer 只播 127.0.0.1，Java 层放宽 TLS 拉 https 直链、自动跟随 http→https 重定向、Range/206 透传）；TLS 放宽不再依赖系统时间（老 CA/无 RTC 都生效）；公网请求不再把域名换 IP；在线解析失败自动重签一次并弹提示；弱网慢准备超时放宽到 45 秒且不打断播放；在线下载前重新取直链；诊断日志同步写 /sdcard/CarMusic/diag.log。版本 4.7.1/49。"
 }
